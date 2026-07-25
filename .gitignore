@@ -1,0 +1,214 @@
+# =============================================================================
+# IDEs and editors
+# =============================================================================
+
+# CLion / JetBrains
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+Session.vim
+
+# Emacs
+\#*\#
+.#*
+.dir-locals.el
+
+# =============================================================================
+# CMake
+# =============================================================================
+
+# Conventional build directories
+build/
+build-*/
+_build/
+_build-*/
+out/
+out-*/
+
+# CLion-generated CMake build directories
+cmake-build-*/
+
+# Local installation/staging directories
+install/
+_install/
+stage/
+_staging/
+
+# CMake user-specific presets
+CMakeUserPresets.json
+
+# In-source CMake build artifacts
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+_CPack_Packages/
+Testing/
+
+# Generated build-system files
+Makefile
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+
+# Compilation database
+compile_commands.json
+
+# =============================================================================
+# Compiled objects and libraries
+# =============================================================================
+
+# Object files
+*.o
+*.obj
+*.lo
+
+# Static libraries
+*.a
+*.lib
+*.la
+*.lai
+
+# Shared libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Modules
+*.ifc
+*.pcm
+*.gcm
+
+# =============================================================================
+# MSVC diagnostics and incremental-build artifacts
+# =============================================================================
+
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.idb
+*.exp
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.sarif
+
+# =============================================================================
+# Debugging, profiling, coverage, and sanitizers
+# =============================================================================
+
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+*.coverage
+coverage/
+coverage-*/
+lcov.info
+
+# Crash dumps
+*.dmp
+core
+core.*
+vgcore.*
+
+# =============================================================================
+# Generated documentation
+# =============================================================================
+
+docs/html/
+docs/latex/
+doxygen/
+Doxyfile.bak
+
+# =============================================================================
+# Package-manager and dependency caches
+# =============================================================================
+
+# Conan
+.conan/
+conanbuildinfo.*
+conan.lock
+
+# vcpkg local installation
+vcpkg_installed/
+
+# Hunter
+_Hunter/
+
+# CMake FetchContent dependency/build directories
+_deps/
+
+# =============================================================================
+# Temporary files
+# =============================================================================
+
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+.cache/
+tmp/
+temp/
+
+# =============================================================================
+# Operating-system debris
+# =============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux desktop/file managers
+.directory
+.Trash-*
+.nfs*
